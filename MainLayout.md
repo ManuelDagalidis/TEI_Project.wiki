@@ -27,6 +27,6 @@
     * Price Range
   * Αφού ο χρήστης εισάγει όλα τα filters και πατήσει SEARCH, θα τον πηγαίνει στο **_PedalListLayout_** όπου θα εμφανίζει όλα τα πετάλια τα οποία πληρούν τα filters του χρήστη
 
-# Concept Art - Layouts
+# Concept Art
 
 ![MainLayout](https://i.imgur.com/HmUk9DI.png)
